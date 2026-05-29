@@ -1,0 +1,55 @@
+body {
+    font-family: 'Share Tech Mono', monospace;
+    background-image: url("images/Градиентная\ зернистая\ текстура\ _\ Бесплатный\ вектор.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.move-icon {
+    height: 60px;
+    padding: 10px;
+}
+
+.move-button {
+    background-color: transparent;
+    border: 3px solid white;
+    height: 120px;
+    width: 120px;
+    border-radius: 60px;
+    cursor: pointer;
+}
+
+.result {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.move-icon2 {
+    height: 50px;
+}
+
+.score {
+    margin-top: 60px;
+}
+
+.reset,
+.auto-play {
+    background-color: aqua;
+    border: none;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
